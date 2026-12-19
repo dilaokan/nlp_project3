@@ -1,0 +1,16 @@
+{
+  "dataset": "kmfoda/booksum",
+  "split": "test",
+  "full": {
+    "index": 10,
+    "title": "The Prince.chapters 20-26",
+    "source": "gradesaver",
+    "url": "https://web.archive.org/web/20210417004655/https://www.gradesaver.com/the-prince/study-guide/summary-section-7-chapters-xx-xxvi"
+  },
+  "demo": {
+    "index": 35,
+    "title": "The Prince.chapter 25",
+    "source": "shmoop",
+    "url": "https://web.archive.org/web/20210420060055/https://www.shmoop.com/study-guides/literature/prince-machiavelli/summary/chapter-25"
+  }
+}

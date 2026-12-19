@@ -1,0 +1,2 @@
+tokenizers==1.0.0
+matplotlib==3.11.2

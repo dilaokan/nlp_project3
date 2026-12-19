@@ -1,0 +1,48 @@
+{
+  "config": {
+    "model": "gemma3:4b-it-qat",
+    "digest": "d01ad0579247579135cd4d4b156cab36613d1936ccfd9b81e4be6f4ef05416fe",
+    "version": "0.40.22",
+    "quantization": "Q4_0",
+    "max_context": 131072,
+    "options": {
+      "num_ctx": 4096,
+      "temperature": 0,
+      "seed": 42,
+      "top_k": 64,
+      "top_p": 0.95,
+      "repeat_penalty": 1.0,
+      "stop": [
+        "<end_of_turn>"
+      ]
+    }
+  },
+  "order": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    8,
+    9,
+    10,
+    5,
+    6
+  ],
+  "calls": [
+    {
+      "stage": "last",
+      "prompt": "Summarize the supplied material in English. Write 15 self-contained short sentences totalling about 260 words. Cover the beginning, middle and end in order. Preserve exceptions and criticisms. Keep historical examples separate and attribute each accurately. Use only the supplied evidence. Name the subject in each sentence. Give plain prose without any preface, title, numbering, markdown or word count. Merge repeated ideas across these ordered passage summaries.",
+      "source": "A new prince should always arm his subjects to foster loyalty and dependence, rejecting the strategy of disarming them, which breeds distrust and reliance on mercenaries. The author advises cultivating internal divisions like factions in tributary cities, a tactic he views as a sign of weakness and ultimately ineffective in times of war, contrasting it with the elevation gained through overcoming external threats.\n\nThe author\u2019s main claim is that princes often find greater loyalty and assistance from those initially distrusted, provided they offer a path to redemption, rather than those initially trusted. He rejects the idea that simply trusting someone guarantees their loyalty, emphasizing the importance of understanding the motivations behind initial favor and avoiding alienating the populace.\n\nThe author\u2019s main claim is that a prince\u2019s esteem rises through undertaking great enterprises and setting a fine example, exemplified by Ferdinand of Aragon\u2019s rise to power. He rejects the idea that a prince should remain neutral in conflicts, arguing that declaring a side, even as an enemy, is strategically advantageous.\n\nAntiochus\u2019s example demonstrates that neutrality invites conquest and ruin, as those who are not friends will demand it, while friends will plead for alliance. A prince should therefore actively choose a side in conflicts, prioritizing a beneficial alliance even if risky, and avoid becoming a subject of a more powerful victor.\n\nThe author\u2019s main claim is that a state\u2019s loss is primarily due to the prince\u2019s own failings\u2014specifically, neglecting to secure the nobles and failing to prepare for conflict\u2014rather than simply relying on fortune. He rejects the view that external forces entirely dictate outcomes, arguing that individuals retain agency to prepare and defend themselves.\n\nA prince can be happy and ruined without changing his disposition, primarily because he relies on fortune and doesn\u2019t adapt to the shifting times. The author rejects the view that consistent character guarantees success, arguing instead that a prince\u2019s fortune depends on aligning his actions with the prevailing spirit of the times. Pope Julius the Second exemplifies this, succeeding through impetuous action while caution would have led to ruin.\n\nThe author argues that Italy\u2019s current state of subjugation is necessary to reveal the virtue of an Italian spirit, mirroring historical examples like the captivity of Israel or the oppression of Persia. He rejects the notion that divine intervention alone can redeem Italy, instead advocating for the Medici family\u2019s leadership and military prowess, citing past successes of figures like Theseus and Cyrus.\n\nThe author\u2019s main claim is that a new Italian army, specifically designed to overcome the weaknesses of existing forces like Spanish and Swiss infantry, is crucial for Italy\u2019s liberation and the rise of a powerful new prince. He rejects the idea that simply relying on existing military models, like those of the Spanish or Swiss, will be sufficient to defend against foreign aggression.\n\nThe author\u2019s main claim is that a prince\u2019s judgment of his servants reveals his own intelligence and character, as the quality of his choices reflects his ability to discern capable individuals. He rejects the idea that a prince can simply rely on superficial appearances or praise, instead emphasizing the importance of recognizing self-serving behavior.\n\nA wise prince should consult with trusted advisors, prioritizing their honest opinions and questioning them thoroughly, while disregarding unsolicited advice and maintaining firm resolutions. The author rejects the notion that a prince\u2019s wisdom is derived solely from his advisors, arguing that a self-wiser prince will ultimately be more successful.",
+      "summary": "A new prince must arm his subjects to foster loyalty, rejecting the dangerous strategy of disarming them and creating dependence. The author advocates for cultivating internal divisions, like factions in tributary cities, recognizing this as a sign of weakness and ultimately ineffective in war. \n\nThe author\u2019s central argument is that princes often gain greater loyalty from those initially distrusted, provided they offer a path to redemption, rather than relying on simple trust. He cautions against assuming that trust automatically guarantees loyalty, stressing the need to understand motivations and avoid alienating the populace. \n\nA prince\u2019s esteem rises through undertaking great enterprises, exemplified by Ferdinand of Aragon\u2019s ascent to power, rejecting the notion of neutrality in conflict. Declaring a side, even as an enemy, is strategically advantageous, as demonstrated by Antiochus\u2019s experience. \n\nAntiochus\u2019s example illustrates that neutrality invites conquest and ruin, as those who are not friends will demand alliance, while friends will plead for it. A prince should actively choose a side, prioritizing a beneficial alliance, even if risky, avoiding becoming a subject of a more powerful victor. \n\nThe author contends that a state\u2019s loss is primarily due to the prince\u2019s own failings, specifically neglecting the nobles and failing to prepare for conflict, rejecting the idea that fortune alone dictates outcomes. Individuals retain agency to prepare and defend themselves. \n\nA prince can be happy and ruined without changing his disposition, relying on fortune and failing to adapt to the shifting times. The author rejects the belief that consistent character guarantees success, arguing that a prince\u2019s fortune depends on aligning his actions with the prevailing spirit of the times, as exemplified by Pope Julius the Second. \n\nItaly\u2019s current subjugation serves to reveal the virtue of an Italian spirit, mirroring historical examples like the captivity of Israel or the oppression of Persia. The author rejects divine intervention as a sole solution, advocating for the Medici family\u2019s leadership and military prowess, citing the successes of figures like Theseus and Cyrus. \n\nA new Italian army, specifically designed to overcome the weaknesses of existing forces like Spanish and Swiss infantry, is crucial for Italy\u2019s liberation and the rise of a powerful new prince, rejecting reliance on existing military models. \n\nA prince\u2019s judgment of his servants reveals his own intelligence and character, emphasizing the importance of recognizing self-serving behavior, rejecting superficial appearances or praise. \n\nA wise prince should consult with trusted advisors, prioritizing their honest opinions and questioning them thoroughly, while disregarding unsolicited advice and maintaining firm resolutions. \n\nThe author argues that a prince\u2019s wisdom is not solely derived from his advisors, asserting that a self-wiser prince will ultimately be more successful.",
+      "num_predict": 640,
+      "input_tokens": 781,
+      "output_tokens": 546,
+      "seconds": 70.72577329998603
+    }
+  ],
+  "metrics": {
+    "pieces": 10,
+    "seconds": 70.72577329998603
+  }
+}

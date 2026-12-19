@@ -1,0 +1,101 @@
+{
+  "config": {
+    "model": "gemma3:4b-it-qat",
+    "digest": "d01ad0579247579135cd4d4b156cab36613d1936ccfd9b81e4be6f4ef05416fe",
+    "version": "0.40.22",
+    "quantization": "Q4_0",
+    "max_context": 131072,
+    "options": {
+      "num_ctx": 4096,
+      "temperature": 0,
+      "seed": 42,
+      "top_k": 64,
+      "top_p": 0.95,
+      "repeat_penalty": 1.0,
+      "stop": [
+        "<end_of_turn>"
+      ]
+    },
+    "document_tokens": 8785
+  },
+  "metrics": {
+    "seconds": 70.02,
+    "pieces": 6,
+    "summary_tokens": 177,
+    "ROUGE-1": 0.2826666666666667,
+    "ROUGE-2": 0.021447721179624665,
+    "ROUGE-L": 0.144
+  },
+  "calls": [
+    {
+      "stage": "Map 1/6",
+      "prompt": "Write a factual summary of this passage in at most 60 words. Keep important findings, names and numbers. Output only the summary.",
+      "source": "It is not unknown to me how many men have had, and still have, the opinion that the affairs of the world are in such wise governed by fortune and by God that men with their wisdom cannot direct them and that no one can even help them; and because of this they would have us believe that it is not necessary to labour much in affairs, but to let chance govern them. This opinion has been more credited in our times because of the great changes in affairs which have been seen, and may still be seen, every day, beyond all human conjecture. Sometimes pondering over this, I am in some degree inclined to their opinion. Nevertheless, not to extinguish our free will, I hold it to be true that Fortune is the arbiter of one-half of our actions,(*) but that she still leaves us to direct the other half, or perhaps a little less.\n\n     (*) Frederick the Great was accustomed to say: \"The older      one gets the more convinced one becomes that his Majesty      King Chance does three-quarters of the business of this      miserable universe.\" Sorel's \"Eastern Question.\"\n\n",
+      "summary": "The passage suggests a widespread belief that fortune and God govern worldly affairs, leading to a reliance on chance. Frederick the Great famously stated that \u201cKing Chance\u201d controls three-quarters of the universe. However, the author argues that humans retain some free will to direct a portion of their actions, acknowledging fortune\u2019s influence.",
+      "num_predict": 224,
+      "input_tokens": 265,
+      "output_tokens": 65,
+      "seconds": 8.207178700016811
+    },
+    {
+      "stage": "Map 2/6",
+      "prompt": "Write a factual summary of this passage in at most 60 words. Keep important findings, names and numbers. Output only the summary.",
+      "source": "I compare her to one of those raging rivers, which when in flood overflows the plains, sweeping away trees and buildings, bearing away the soil from place to place; everything flies before it, all yield to its violence, without being able in any way to withstand it; and yet, though its nature be such, it does not follow therefore that men, when the weather becomes fair, shall not make provision, both with defences and barriers, in such a manner that, rising again, the waters may pass away by canal, and their force be neither so unrestrained nor so dangerous. So it happens with fortune, who shows her power where valour has not prepared to resist her, and thither she turns her forces where she knows that barriers and defences have not been raised to constrain her.\n\nAnd if you will consider Italy, which is the seat of these changes, and which has given to them their impulse, you will see it to be an open country without barriers and without any defence. For if it had been defended by proper valour, as are Germany, Spain, and France, either this invasion would not have made the great changes it has made or it would not have come at all. And this I consider enough to say concerning resistance to fortune in general.\n\n",
+      "summary": "The passage likens fortune to a destructive river, highlighting the need for preparedness. Italy\u2019s vulnerability to invasion, lacking defenses like Germany, Spain, and France, demonstrates how fortune favors those who anticipate and resist its power through strategic barriers and defenses.",
+      "num_predict": 224,
+      "input_tokens": 292,
+      "output_tokens": 51,
+      "seconds": 7.694962300010957
+    },
+    {
+      "stage": "Map 3/6",
+      "prompt": "Write a factual summary of this passage in at most 60 words. Keep important findings, names and numbers. Output only the summary.",
+      "source": "But confining myself more to the particular, I say that a prince may be seen happy to-day and ruined to-morrow without having shown any change of disposition or character. This, I believe, arises firstly from causes that have already been discussed at length, namely, that the prince who relies entirely on fortune is lost when it changes. I believe also that he will be successful who directs his actions according to the spirit of the times, and that he whose actions do not accord with the times will not be successful. Because men are seen, in affairs that lead to the end which every man has before him, namely, glory and riches, to get there by various methods; one with caution, another with haste; one by force, another by skill; one by patience, another by its opposite; and each one succeeds in reaching the goal by a different method. One can also see of two cautious men the one attain his end, the other fail; and similarly, two men by different observances are equally successful, the one being cautious, the other impetuous; all this arises from nothing else than whether or not they conform in their methods to the spirit of the times. This follows from what I have said, that two men working differently bring about the same effect, and of two working similarly, one attains his object and the other does not.\n\n",
+      "summary": "Machiavelli argued that a prince\u2019s success depends not on inherent character, but on adapting to the \u201cspirit of the times.\u201d He observed that cautious and impetuous individuals, even when employing different methods, could achieve similar outcomes, highlighting the importance of situational awareness in leadership and achieving glory and riches.",
+      "num_predict": 224,
+      "input_tokens": 311,
+      "output_tokens": 62,
+      "seconds": 9.219937800022308
+    },
+    {
+      "stage": "Map 4/6",
+      "prompt": "Write a factual summary of this passage in at most 60 words. Keep important findings, names and numbers. Output only the summary.",
+      "source": "Changes in estate also issue from this, for if, to one who governs himself with caution and patience, times and affairs converge in such a way that his administration is successful, his fortune is made; but if times and affairs change, he is ruined if he does not change his course of action. But a man is not often found sufficiently circumspect to know how to accommodate himself to the change, both because he cannot deviate from what nature inclines him to do, and also because, having always prospered by acting in one way, he cannot be persuaded that it is well to leave it; and, therefore, the cautious man, when it is time to turn adventurous, does not know how to do it, hence he is ruined; but had he changed his conduct with the times fortune would not have changed.\n\n",
+      "summary": "This passage describes how successful governance requires adaptability. A cautious leader thrives in stable times but fails when circumstances shift, leading to ruin.  Individuals often resist change due to ingrained habits and a reluctance to abandon past successes, ultimately hindering their ability to adjust and preserve their fortune.",
+      "num_predict": 224,
+      "input_tokens": 202,
+      "output_tokens": 55,
+      "seconds": 6.628658900037408
+    },
+    {
+      "stage": "Map 5/6",
+      "prompt": "Write a factual summary of this passage in at most 60 words. Keep important findings, names and numbers. Output only the summary.",
+      "source": "Pope Julius the Second went to work impetuously in all his affairs, and found the times and circumstances conform so well to that line of action that he always met with success. Consider his first enterprise against Bologna, Messer Giovanni Bentivogli being still alive. The Venetians were not agreeable to it, nor was the King of Spain, and he had the enterprise still under discussion with the King of France; nevertheless he personally entered upon the expedition with his accustomed boldness and energy, a move which made Spain and the Venetians stand irresolute and passive, the latter from fear, the former from desire to recover the kingdom of Naples; on the other hand, he drew after him the King of France, because that king, having observed the movement, and desiring to make the Pope his friend so as to humble the Venetians, found it impossible to refuse him. Therefore Julius with his impetuous action accomplished what no other pontiff with simple human wisdom could have done; for if he had waited in Rome until he could get away, with his plans arranged and everything fixed, as any other pontiff would have done, he would never have succeeded. Because the King of France would have made a thousand excuses, and the others would have raised a thousand fears.\n\nI will leave his other actions alone, as they were all alike, and they all succeeded, for the shortness of his life did not let him experience the contrary; but if circumstances had arisen which required him to go cautiously, his ruin would have followed, because he would never have deviated from those ways to which nature inclined him.\n\n",
+      "summary": "Pope Julius II\u2019s impulsive leadership proved remarkably successful, exemplified by his swift invasion of Bologna despite opposition from Spain, Venice, and initially France. He secured the King of France\u2019s support by acting decisively, achieving a victory that wouldn\u2019t have been possible through cautious planning, a characteristic that ultimately contributed to his success despite a short reign.",
+      "num_predict": 224,
+      "input_tokens": 362,
+      "output_tokens": 70,
+      "seconds": 8.64975429995684
+    },
+    {
+      "stage": "Map 6/6",
+      "prompt": "Write a factual summary of this passage in at most 60 words. Keep important findings, names and numbers. Output only the summary.",
+      "source": "I conclude, therefore that, fortune being changeful and mankind steadfast in their ways, so long as the two are in agreement men are successful, but unsuccessful when they fall out. For my part I consider that it is better to be adventurous than cautious, because fortune is a woman, and if you wish to keep her under it is necessary to beat and ill-use her; and it is seen that she allows herself to be mastered by the adventurous rather than by those who go to work more coldly. She is, therefore, always, woman-like, a lover of young men, because they are less cautious, more violent, and with more audacity command her.",
+      "summary": "Niccol\u00f2 Machiavelli argued that human success hinges on aligning with fortune\u2019s unpredictable nature. He favored adventurousness over caution, believing that a forceful, daring approach\u2014characteristic of youth\u2014better captures fortune\u2019s fickle nature, as she favors those who actively pursue her.",
+      "num_predict": 224,
+      "input_tokens": 172,
+      "output_tokens": 56,
+      "seconds": 6.669602599984501
+    },
+    {
+      "stage": "Final Reduce",
+      "prompt": "Write a coherent summary of the book excerpt in at most 180 words. Preserve the central arguments, examples and conclusions. Avoid repetition. Use only supplied information. Output only the summary. Combine the following ordered section summaries.",
+      "source": "The passage suggests a widespread belief that fortune and God govern worldly affairs, leading to a reliance on chance. Frederick the Great famously stated that \u201cKing Chance\u201d controls three-quarters of the universe. However, the author argues that humans retain some free will to direct a portion of their actions, acknowledging fortune\u2019s influence.\n\nThe passage likens fortune to a destructive river, highlighting the need for preparedness. Italy\u2019s vulnerability to invasion, lacking defenses like Germany, Spain, and France, demonstrates how fortune favors those who anticipate and resist its power through strategic barriers and defenses.\n\nMachiavelli argued that a prince\u2019s success depends not on inherent character, but on adapting to the \u201cspirit of the times.\u201d He observed that cautious and impetuous individuals, even when employing different methods, could achieve similar outcomes, highlighting the importance of situational awareness in leadership and achieving glory and riches.\n\nThis passage describes how successful governance requires adaptability. A cautious leader thrives in stable times but fails when circumstances shift, leading to ruin.  Individuals often resist change due to ingrained habits and a reluctance to abandon past successes, ultimately hindering their ability to adjust and preserve their fortune.\n\nPope Julius II\u2019s impulsive leadership proved remarkably successful, exemplified by his swift invasion of Bologna despite opposition from Spain, Venice, and initially France. He secured the King of France\u2019s support by acting decisively, achieving a victory that wouldn\u2019t have been possible through cautious planning, a characteristic that ultimately contributed to his success despite a short reign.\n\nNiccol\u00f2 Machiavelli argued that human success hinges on aligning with fortune\u2019s unpredictable nature. He favored adventurousness over caution, believing that a forceful, daring approach\u2014characteristic of youth\u2014better captures fortune\u2019s fickle nature, as she favors those who actively pursue her.",
+      "summary": "The excerpt explores the complex relationship between human agency and the unpredictable forces of fortune. It posits that while \u201cKing Chance\u201d significantly influences events, humans retain a degree of free will to shape their outcomes. Fortune is presented as a disruptive force, exemplified by Italy\u2019s vulnerability and requiring proactive defense strategies, as demonstrated by Germany\u2019s fortifications.\n\nMachiavelli\u2019s philosophy emphasizes adapting to the \u201cspirit of the times,\u201d illustrating how both cautious and impulsive leaders can achieve similar results through situational awareness.  A stable leader\u2019s rigidity can lead to failure when circumstances change, highlighting the need for adaptability. Pope Julius II\u2019s rapid success, achieved through decisive action and leveraging fortune\u2019s shifts, serves as a key example. Ultimately, the passage argues that aligning with fortune\u2019s unpredictable nature, favoring boldness and strategic action over rigid caution, is crucial for achieving lasting success and prosperity.",
+      "num_predict": 512,
+      "input_tokens": 414,
+      "output_tokens": 178,
+      "seconds": 22.952527099987492
+    }
+  ]
+}
